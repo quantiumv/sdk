@@ -13,7 +13,7 @@ The software development kit for [QuantiumV](https://github.com/quantiumv/core),
 
 ## Requirements
 
-- Linux, or Windows with WSL 2 (Ubuntu 24.04). On WSL, keep the work in the Linux file system rather than under `/mnt/c/`: the simulator is much slower across the Windows boundary.
+- Linux, or Windows with WSL 2 (Ubuntu 24.04).
 - The RISC-V GNU toolchain (`riscv64-unknown-elf-gcc`), GNU Make, `dtc` and `qemu-system-riscv64`.
 - Icarus Verilog 13, built from source (the Ubuntu package is too old for the core).
 - A clone of [`core`](https://github.com/quantiumv/core), with `CORE_REPO_PATH` pointing at it.
